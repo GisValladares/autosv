@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>AutoSV.com</title>
+</head>
+<body>
+    <header class="header">
+
+
+        <div class="menu container">
+            <a href="#" class="logo">AutoSV</a>
+            <input type="checkbox" id="menu">
+            <label for="menu"><img src="img/menuicono.png" class="menu-icono" alt="menu"></label>
+            <nav class="navbar">
+                <ul>
+                    <li>
+                       <a href="#">Inicio</a> 
+                    </li>
+                    <li>
+                        <a href="#">Servicios</a>
+                    </li>
+                    <li>
+                        <a href="#">Productos</a>
+                    </li>
+                    <li>
+                        <a href="#">Compras</a>
+                    </li>
+                    <li>
+                        <a href="#">Contacto</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div>
+                <ul>
+                    <li class="submenu">
+                        <img src="img/carritopng.png" id="img-carrito" alt="">
+                        <div id="carrito">
+                            <table id="lista-carrito">
+                                <thead>
+                                    <tr>
+                                        <th>Imagen</th>
+                                        <th>Nombre</th>
+                                        <th>Precio</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                            <a href="#" id="vaciar-carrito" class="btn-2">Vaciar carrito</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+
+        <div class="header-content container">
+            <h1>Autos SV</h1>
+            <p>
+                Autos SV es la plataforma digital líder en El Salvador para la compra de autos 100% nuevos. 
+                Ofrecemos un catálogo actualizado con las marcas y modelos más reconocidos del mercado, 
+                garantizando calidad, respaldo y precios transparentes.
+            </p>
+
+            <div class="botons">
+                <a href="#" class="btn-1">Más información</a>
+                <a href="#" class="btn-1">Menu</a>
+            </div>
+
+            <div class="socials-1">
+                <img src="img/facebooklogo.png" alt="">
+                <img src="img/insta.png" alt="">
+                <img src="img/xlogo.png" alt="">
+            </div>
+
+            <a href="#lista">
+                <img class="arrow" src="img/arrowpng.png" alt="">
+            </a>
+        </div>
+    </header>
+
+    <!-- SECCION AUTOS FORD -->
+    <section class="autos container">
+        <div class="autos-1">
+            <h3>FORD</h3>
+            <hr>
+            <p>Sección nuevos Ford</p>
+        </div>
+
+        <div class="autos-2">
+            <h2>Modelos <br> exlusivos <br> para ti! </h2>
+        </div>
+    </section>
+
+
+    <section class="fordAuto container" id="lista">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <div class="ford">
+                        <h3>Ford Explorer 2025</h3>
+                        <p class="precio">$39,755</p>
+                        <img src="img/fordexplorer2025.png" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, laborum.</p>
+                        <a href="#" class="agregar-carrito btn-2" data-id="1">Agregar al carrito</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="ford">
+                        <h3>Ford Ranger 2025</h3>
+                        <p class="precio">$45,000</p>
+                        <img src="img/fordranger2025.png" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, laborum.</p>
+                        <a href="#" class="agregar-carrito btn-2" data-id="2">Agregar al carrito</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="ford">
+                        <h3>Ford Escape 2025</h3>
+                        <p class="precio">$39,895</p>
+                        <img src="img/fordscape2025.png" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, laborum.</p>
+                        <a href="#" class="agregar-carrito btn-2" data-id="3">Agregar al carrito</a>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+
+
+
+        </div>
+    </section>
+
+
+    <!-- SECCION AUTOS KIA -->
+    <section class="autos container">
+        <div class="autos-1">
+            <h3>KIA</h3>
+            <hr>
+            <p>Sección nuevos Kia</p>
+        </div>
+
+        <div class="autos-2">
+            <h2>Modelos <br> más modernos </h2>
+        </div>
+    </section>
+
+    <section class="kiaAuto container" id="lista-1">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <div class="kia">
+                        <h3>Kia Sorento 2025</h3>
+                        <p class="precio">$36,990</p>
+                        <img src="img/kiasorento2025.png" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, laborum.</p>
+                        <a href="#" class="agregar-carrito btn-2" data-id="4">Agregar al carrito</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="kia">
+                        <h3>Kia Sportage 2025</h3>
+                        <p class="precio">$27,390</p>
+                        <img src="img/kiasportage2025.png" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, laborum.</p>
+                        <a href="#" class="agregar-carrito btn-2" data-id="5">Agregar al carrito</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="kia">
+                        <h3>Kia Tasman 2025</h3>
+                        <p class="precio">$69,990</p>
+                        <img src="img/kiatasman2025.png" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, laborum.</p>
+                        <a href="#" class="agregar-carrito btn-2" data-id="6">Agregar al carrito</a>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+
+
+
+        </div>
+    </section>
+
+
+    <!-- SECCION AUTOS TOYOTA -->
+    <section class="autos container">
+        <div class="autos-1">
+            <h3>TOYOTA</h3>
+            <hr>
+            <p>Sección nuevos Toyota</p>
+        </div>
+
+        <div class="autos-2">
+            <h2>Modelos <br> más robustos </h2>
+        </div>
+    </section>
+
+    <section class="toytaAuto container" id="lista-2">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <div class="toyota">
+                        <h3>Toyota 4runner Limited 2025</h3>
+                        <p class="precio">$60,700</p>
+                        <img src="img/toyota4runnerlimited2025.png" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, laborum.</p>
+                        <a href="#" class="agregar-carrito btn-2" data-id="7">Agregar al carrito</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="toyota">
+                        <h3>Toyota Rav4 2025</h3>
+                        <p class="precio">$41,000</p>
+                        <img src="img/toyotarav42025.png" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, laborum.</p>
+                        <a href="#" class="agregar-carrito btn-2" data-id="8">Agregar al carrito</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="toyota">
+                        <h3>Toyota Rush 2025</h3>
+                        <p class="precio">$23,590</p>
+                        <img src="img/toyotarush2025.png" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, laborum.</p>
+                        <a href="#" class="agregar-carrito btn-2" data-id="9">Agregar al carrito</a>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+
+
+
+        </div>
+    </section>
+    
+    <!-- CONTACTOS -->
+    <section class="autos container">
+        <div class="autos-1">
+            <hr>
+            <p>Contacto</p>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer container">
+        <div class="links">
+            <div class="link">
+                <h3>Redes</h3>
+                <p>
+                    Puedes visitar nuestras redes sociales para más 
+                    información sobre nuestros productos.
+                </p>
+                <div class="socials-2">
+                    <img src="img/facebooklogo.png" alt="">
+                    <img src="img/insta.png" alt="">
+                    <img src="img/xlogo.png" alt="">
+                </div>
+            </div>
+
+            <div class="link">
+                <h3>Sobre nosotros</h3>
+                <ul>
+                    <li><a href="#">Compras</a></li>
+                    <li><a href="#">Promociones</a></li>
+                    <li><a href="#">Programas</a></li>
+                    <li><a href="#">Servicios</a></li>
+                    <li><a href="#">Conctacto</a></li>
+                    <li><a href="#">Medios</a></li>
+                </ul>
+            </div>
+
+            <div class="link">
+                <h3>Información</h3>
+                <ul>
+                    <li><a href="#">Data protection</a></li>
+                    <li><a href="#">Cookies</a></li>
+                    <li><a href="#">Trabajos</a></li>
+                    <li><a href="#">autosv@gmail.com</a></li>
+                    <li><a href="#">San Salvador, El Salvador</a></li>
+                    <li><a href="#">Eventos</a></li>
+                </ul>
+            </div>
+
+            <div class="link">
+                <h3>Envía tus comentarios</h3>
+                <form>
+                    <input type="text" placeholder="Nombre" class="input">
+                    <input type="email" placeholder="Email" class="input">
+                    <textarea class="input"></textarea>
+                    <input class="btn-3" type="submit" value="Enviar">
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    
+
+<!-- Al final del body -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
